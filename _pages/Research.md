@@ -12,7 +12,7 @@ author_profile: true
 - **Park, J.** and Gaynanova, I. (2026+) [Fréchet regression of multivariate distributions with nonparanormal transport](https://arxiv.org/abs/2603.07014). arXiv:2603.07014. [R package [NonparaTransport](https://github.com/IrinaStatsLab/NonparaTransport)].
     - **IMS New Researchers Travel Award**
 - <u>Shao, E.</u>\*, **Park, J.**\*, Punjabi, N., Jiang, H., and Gaynanova, I. (2026+) [Fast distance computation between multivariate distributions via nonparanormal Transport](https://arxiv.org/abs/2603.00322). Under R&R at *Journal of Computational and Graphical Statistics*. [R package [NonparaTransport](https://github.com/IrinaStatsLab/NonparaTransport)]. (<u>Shao, E.</u> received IMS Hannan Graduate Student Travel Award 2026)
-- **Park, J.**, Park, C., Ahn, J. (2026+) [Geometry-preserving and interpretable dimension reduction of compositional data](https://arxiv.org/abs/2509.05563). arXiv:2509.05563. [Python codes.](https://github.com/pjywang/CKDR)
+- **Park, J.**, Park, C., Ahn, J. (2026+) [Geometry-preserving and interpretable dimension reduction of compositional data](https://arxiv.org/abs/2509.05563). Under R&R at *Journal of Machine Learning Research*. arXiv:2509.05563. [Python codes.](https://github.com/pjywang/CKDR)
 
 
 

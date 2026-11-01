@@ -7,7 +7,7 @@ author_profile: true
 
 ## Meet Latte :)
 
-My dog Latte, and a few moments from our walks together.
+This is my dog Latte!
 
 <style>
 /* Preserve the collage and portrait proportions, with a comfortable reading width. */
