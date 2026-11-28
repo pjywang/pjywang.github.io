@@ -43,7 +43,7 @@ author_profile: true
 
 I am a postdoctoral research fellow in the Biostatistics Department of the University of Michigan, working with Dr. [Irina Gaynanova](https://irinagain.github.io/).
 
-I develop efficient and interpretable methods for analyzing *non-Euclidean data* arising in modern biomedical applications. My research keywords and primary application targets (in parentheses) include:
+I develop efficient and interpretable methods for analyzing **non-Euclidean data** arising in modern biomedical applications. My research keywords and primary application targets (in parentheses) include:
 - Distributional data analysis, optimal transport (wearable device data)
 - Compositional data analysis, sufficient dimension reduction (microbiome data)
 - Statistical machine learning, kernel methods
@@ -54,7 +54,7 @@ I develop efficient and interpretable methods for analyzing *non-Euclidean data*
 
  <!-- interested in developing methods for nonnegative data, functional data, and tensor data analysis. On the theoretical side, I am interested in kernel conditional mean embedding, sufficient dimension reduction, and high-dimensional statistics. -->
 
-I earned my Ph.D. in Mathematical Sciences under the guidance of Professors [Cheolwoo Park](https://sites.google.com/view/parkcw/home?authuser) and [Jeongyoun Ahn](https://statds.kaist.ac.kr/professor) at KAIST. Before working on statistics, I was a research assistant in algebraic geometry under the supervision of Professor Sijong Kwak until the summer of 2021.
+I earned my Ph.D. in Mathematical Sciences under the guidance of Professors [Cheolwoo Park](https://sites.google.com/view/parkcw/home?authuser) and [Jeongyoun Ahn](https://statds.kaist.ac.kr/professor) at KAIST. Before transitioning to statistics, I was a research assistant in algebraic geometry under the supervision of Professor Sijong Kwak until the summer of 2021.
 
 I enjoy coffee :coffee:, singing, and walks with my dog [Latte]({{ '/latte/' | relative_url }}) :dog: :paw_prints: :).
 
@@ -62,9 +62,10 @@ I enjoy coffee :coffee:, singing, and walks with my dog [Latte]({{ '/latte/' | r
 
 <span style="color:#8B0000">**I will be on the 2026-27 academic job market**</span>
 
-Here is my [CV](/assets/CV.pdf) (last updated: Sep 2026)
+Here is my [CV](/assets/CV.pdf) (last updated: Nov 2026)
 
 **Awards/Invited Programs**
+- SLDS 2026 Conference Poster Award
 - IMS New Researchers Travel Award (2026)
 - IMSI Long Program visit, Connectomics (2026)
 - Best Ph.D. Dissertation Award, Korean Statistical Society (2025)

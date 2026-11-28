@@ -5,9 +5,8 @@ title: "Meet Latte"
 author_profile: true
 ---
 
-## Meet Latte :)
+## Meet my dog Latte!
 
-This is my dog Latte!
 
 <style>
 /* Preserve the collage and portrait proportions, with a comfortable reading width. */
