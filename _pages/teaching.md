@@ -9,7 +9,7 @@ author_profile: true
 
 ### University of Michigan
 
-- *Health Applications of Multivariate Analysis (BIOS 690)*, Fall 2026. Two guest lectures scheduled.
+- *Health Applications of Multivariate Analysis (BIOS 690)*, Fall 2026. Topic: kernel methods and kernel PCA.
 
 ### KAIST
 

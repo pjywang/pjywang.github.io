@@ -43,16 +43,10 @@ author_profile: true
 
 I am a postdoctoral research fellow in the Biostatistics Department of the University of Michigan, working with Dr. [Irina Gaynanova](https://irinagain.github.io/).
 
-I develop efficient and interpretable methods for analyzing **non-Euclidean data** arising in modern biomedical applications. My research keywords and primary application targets (in parentheses) include:
+I develop efficient and interpretable methods for analyzing **non-Euclidean data** in modern biomedical applications. My research keywords and primary application targets (in parentheses) include:
 - Distributional data analysis, optimal transport (wearable device data)
 - Compositional data analysis, sufficient dimension reduction (microbiome data)
 - Statistical machine learning, kernel methods
- 
-<!-- recent research focuses on distributional data analysis and its applications to wearable device data, such as continuous glucose monitoring (CGM) measurements. I also work on high-dimensional compositional data analysis where I have developed interpretable dimension reduction methods for microbiome data during my Ph.D. studies. -->
-
- <!--In my Ph.D. work, I have primarily worked on *compositional data analysis*, including variable selection, interpretable dimension reduction, and predictive model development. I've also started working on continuous glucose monitoring (CGM) data with Dr. Gaynanova. -->
-
- <!-- interested in developing methods for nonnegative data, functional data, and tensor data analysis. On the theoretical side, I am interested in kernel conditional mean embedding, sufficient dimension reduction, and high-dimensional statistics. -->
 
 I earned my Ph.D. in Mathematical Sciences under the guidance of Professors [Cheolwoo Park](https://sites.google.com/view/parkcw/home?authuser) and [Jeongyoun Ahn](https://statds.kaist.ac.kr/professor) at KAIST. Before transitioning to statistics, I was a research assistant in algebraic geometry under the supervision of Professor Sijong Kwak until the summer of 2021.
 
@@ -60,7 +54,7 @@ I enjoy coffee :coffee:, singing, and walks with my dog [Latte]({{ '/latte/' | r
 
 <!-- , :wine_glass:, running, -->
 
-<span style="color:#8B0000">**I will be on the 2026-27 academic job market**</span>
+<span style="color:#8B0000">**I am on the 2026-27 academic job market**</span>
 
 Here is my [CV](/assets/CV.pdf) (last updated: Nov 2026)
 
